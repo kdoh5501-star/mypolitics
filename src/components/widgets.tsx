@@ -15,7 +15,7 @@ export function NeedLogin({ what = "이 기능" }: { what?: string }) {
 /* ───────── 여론조사 ───────── */
 function SurveyCards() {
   return (
-    <div className="grid g4">
+    <div className="grid g4 hscroll wide">
       {surveys.map((s) => (
         <div key={s.org} className={`poll-card ${s.kind === "AI" ? "ai" : ""}`}>
           <div className="eyebrow">{s.kind}</div><b>{s.org}</b>
@@ -95,7 +95,7 @@ export function RankBoard() {
   const size = 30; const shown = list.slice(page * size, page * size + size);
   return (
     <div>
-      <div className="grid g5" style={{ marginBottom: 14 }}>{categories.map((c) => (<button key={c.id} className="stat" style={{ background: cat === c.id ? "var(--brand-soft)" : "#fff", textAlign: "left" }} onClick={() => { setCat(c.id); setPage(0); }}><span>{c.label}</span><b>{c.slots}</b><span>개 슬롯</span></button>))}</div>
+      <div className="grid g5 hscroll" style={{ marginBottom: 14 }}>{categories.map((c) => (<button key={c.id} className="stat" style={{ background: cat === c.id ? "var(--brand-soft)" : "#fff", textAlign: "left" }} onClick={() => { setCat(c.id); setPage(0); }}><span>{c.label}</span><b>{c.slots}</b><span>개 슬롯</span></button>))}</div>
       <div className="list">{shown.map((p, i) => (<PRow key={p.id} p={{ ...p, rank: page * size + i + 1 }} right={<div style={{ textAlign: "right" }}><b>NOW {p.score}</b><div className="meta">전체 {p.rank}위</div></div>} />))}</div>
       <div className="row between" style={{ marginTop: 12 }}><span className="meta">{page * size + 1}–{Math.min(list.length, page * size + size)} / {list.length}</span><div className="row"><button className="btn sm" disabled={page === 0} onClick={() => setPage(page - 1)}>이전 30명</button><button className="btn sm" disabled={(page + 1) * size >= list.length} onClick={() => setPage(page + 1)}>다음 30명</button></div></div>
     </div>
@@ -106,7 +106,7 @@ export function TopCarousel() {
   const list = politicians.slice(pg * 10, pg * 10 + 10);
   return (
     <div style={{ position: "relative" }}>
-      <div className="grid g5">{list.map((p) => (<PCard key={p.id} p={p} rank={p.rank} />))}</div>
+      <div className="grid g5 hscroll">{list.map((p) => (<PCard key={p.id} p={p} rank={p.rank} />))}</div>
       <div className="row between" style={{ marginTop: 10 }}><button className="btn sm" disabled={pg === 0} onClick={() => setPg(pg - 1)}>‹ 이전</button><span className="meta">{pg * 10 + 1}–{pg * 10 + 10}위 / TOP100</span><button className="btn sm" disabled={pg >= 9} onClick={() => setPg(pg + 1)}>다음 ›</button></div>
     </div>
   );
