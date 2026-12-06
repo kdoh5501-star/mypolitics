@@ -1,0 +1,8 @@
+"use client";
+import { useSearchParams } from "next/navigation";
+import Link from "next/link";
+import { Page, Ph, Demo, won } from "@/components/ui-kit";
+import { campaigns } from "@/lib/data";
+export default function V() { const sp = useSearchParams(); const category = sp.get("category") ?? undefined; const view = sp.get("view") ?? undefined; const list = view === "archive" ? [] : campaigns.filter((c) => !category || c.cat === category);
+  return (<Page eyebrow="PEOPLE · PROJECTS · POSSIBILITY" title="CAMPAIGN" lead="정책과 활동, 사업과 이야기를 살펴보고 여러분의 기준으로 판단해주세요."><div className="pills"><Link className={!view ? "on" : ""} href="/campaigns">진행 중 {campaigns.length}</Link><Link className={view ? "on" : ""} href="/campaigns?view=archive">ARCHIVE 0</Link></div><div className="pills">{[["", "전체"], ["politics", "정치"], ["culture", "문화·예술"], ["business", "비즈니스·스타트업"]].map(([k, v]) => (<Link key={k} className={(category || "") === k && !view ? "on" : ""} href={k ? `/campaigns?category=${k}` : "/campaigns"}>{v}</Link>))}</div><Demo>화면 이해를 돕기 위한 허구의 예시 캠페인입니다.</Demo>
+    <div className="grid g2">{list.map((c) => { const pct = Math.round((c.raised / c.goal) * 100); return (<Link key={c.id} href={`/campaigns/${c.id}`} className="module"><Ph label="캠페인 이미지" h={150} /><span className="chip" style={{ marginTop: 10 }}>{c.tag}</span><h3 className="h2" style={{ marginTop: 6 }}>{c.title}</h3><div className="meta">{c.person} · {c.role}</div><div className="bar" style={{ margin: "10px 0 6px" }}><i style={{ width: `${Math.min(100, pct)}%` }} /></div><div className="row between meta"><span>{won(c.raised)} 모금 · 목표 {won(c.goal)}</span><b>{pct}%</b></div></Link>); })}</div>{list.length === 0 && <p className="muted">종료된 캠페인이 없습니다.</p>}</Page>); }

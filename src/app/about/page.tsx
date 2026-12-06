@@ -1,0 +1,5 @@
+import Link from "next/link";
+import { Page, Module } from "@/components/ui-kit";
+import { site } from "@/lib/site";
+const F: [string, string, string][] = [["NOW RANK", "나우랭크", "/now"], ["REAL TAXI", "리얼택시", "/mine"], ["TOON", "정치4컷", "/political-comic"], ["STUDIO", "스튜디오", "/studio"], ["POLITICAL DATA", "정치인 비교분석", "/compare"], ["HUMAN ↔ AI POLL", "여론조사", "/ai-panel"], ["POLITICAL MAP", "정치지도", "/political-map"]];
+export default function P() { return (<Page eyebrow="ABOUT" title={`${site.name} 소개`} lead="서비스 소개 문구 자리. 어떤 플랫폼인지 한두 문장으로 직접 작성하세요."><Module title="서비스가 만드는 경험"><div className="grid g3">{["한눈에 이해하는 정보", "직접 판단하는 경험", "내 의견으로 이어지는 참여"].map((t, i) => (<div className="stat" key={t}><span>0{i + 1}</span><b style={{ fontSize: 16 }}>{t}</b><span>설명 문구 자리</span></div>))}</div></Module><Module title="핵심 기능"><div className="grid g3">{F.map(([e, t, h]) => (<Link key={h} href={h} className="stat"><span>{e}</span><b style={{ fontSize: 16 }}>{t}</b><span>기능 자세히 보기 ›</span></Link>))}</div></Module></Page>); }
