@@ -1,0 +1,5 @@
+:HL["/mypolitics/_next/static/chunks/1s-teyn757jno.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"assembly-074","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"person","h":96,"c":"$Q2"}]]
+0:{"b":"PxByV_PsfJKtvUMC9rJA_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

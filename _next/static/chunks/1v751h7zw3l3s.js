@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,43307,e=>{"use strict";e.i(66036),e.S([86050,"Calendar,i,ComparePicker,l,MapView,B,RankBoard,o,SurveyPanel,J,TaxiGame,e,TopCarousel,L,VoteSim,v"])}]);

@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/mypolitics/_next/static/chunks/17_x8a8ghari5.js"
+3:"/mypolitics/_next/static/chunks/2k3czxk_lwyum.js"
+4:I[93963,["$2","$3"],"Header"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+d:I[97367,["$2","$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:I[68027,["$2","$3"],"default",1]
+:HL["/mypolitics/_next/static/chunks/1s-teyn757jno.css","style"]
+9:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/mypolitics/_next/static/chunks/3vt64-q7ta65_.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/mypolitics/_next/static/chunks/4537x9_ao_c_x.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/mypolitics/_next/static/chunks/21yfrq3z6b-se.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"mayor-025","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qb"}]]
+8:[["children",{"s":"person","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qa"}]]
+0:{"P":null,"c":["","person","mayor-025",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/mypolitics/_next/static/chunks/1s-teyn757jno.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/mypolitics/_next/static/chunks/17_x8a8ghari5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/mypolitics/_next/static/chunks/2k3czxk_lwyum.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"wrap layout single","children":["$","div",null,{"className":"module","style":{"textAlign":"center","padding":60},"children":[["$","h1",null,{"className":"h1","children":"페이지를 찾을 수 없습니다"}],["$","$L7",null,{"className":"btn primary","style":{"marginTop":16},"href":"/","children":"홈으로"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"wrap row between","children":[["$","div",null,{"className":"logo","children":[["$","span",null,{"className":"logo-mark"}],"마이정치"," ",["$","span",null,{"className":"meta","children":"내가 참여하는 정치"}]]}],["$","div",null,{"className":"links","children":[["$","$L7",null,{"href":"/inquiry","children":"1:1 문의하기"}],["$","$L7",null,{"href":"/privacy","children":"개인정보처리방침"}],["$","$L7",null,{"href":"/policy","children":"운영정책"}],["$","$L7",null,{"href":"/traffic","children":"트래픽"}],["$","$L7",null,{"href":"/partners","children":"고객/광고주센터"}]]}]]}],["$","div",null,{"className":"wrap meta","style":{"marginTop":10},"children":"사업자 정보를 입력하세요"}]]}]]}]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/mypolitics/_next/static/chunks/1s-teyn757jno.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PxByV_PsfJKtvUMC9rJA_"}
+17:"/mypolitics/_next/static/chunks/3vt64-q7ta65_.js"
+18:"/mypolitics/_next/static/chunks/4537x9_ao_c_x.js"
+19:"/mypolitics/_next/static/chunks/21yfrq3z6b-se.js"
+1a:I[57764,["$2","$3","$17","$18","$19"],"default"]
+9:C
+c:["$","$e",null,{"children":["$","$L1a",null,{"id":"mayor-025"}]}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1b:I[27201,["$2","$3"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"마이정치 - 내가 참여하는 정치"}],["$","meta","1",{"name":"description","content":"내가 참여하는 정치"}],["$","link","2",{"rel":"icon","href":"/mypolitics/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1b","3",{}]]
