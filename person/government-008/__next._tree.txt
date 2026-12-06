@@ -1,5 +1,5 @@
-:HL["/mypolitics/_next/static/chunks/1s-teyn757jno.css","style"]
+:HL["/mypolitics/_next/static/chunks/2d1fjrfo_dis2.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"government-008","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"person","h":96,"c":"$Q2"}]]
-0:{"b":"PxByV_PsfJKtvUMC9rJA_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rIggrKSwomlNg3NQnEWi4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
